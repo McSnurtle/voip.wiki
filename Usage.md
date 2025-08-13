@@ -12,7 +12,7 @@ Once the program is installed and setup (see [Installation](<>)), simply run the
 - The server machine must have its `server_ip` set to `0.0.0.0`.
 - The server machine must have its `relay_audio` set to `true`.
 - All client machines must connect their clients' `server_ip` to the server machine's public IPv4 if connection is not local.
-- All machines share `chunk_size`, `mystery_number`, and `sample_rate` to avoid glitchiness. *CAUTION**: Better compatibility is likely to change this requirement in the future.
+- All machines share `chunk_size`, `mystery_number`, and `sample_rate` to avoid glitchiness. **CAUTION**: Better compatibility is likely to change this requirement in the future.
 
 ## Sending Microphone :studio_microphone: 
 To send your microphone data to a server:
