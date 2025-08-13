@@ -2,10 +2,17 @@ Once the program is installed and setup (see [Installation](<>)), simply run the
 
 ## Examples :eyes:
 **For a LAN pc-to-pc call**:
-- Both machines should have their server's `server_ip` set to `0.0.0.0`.
-- Both machines should have each other's local IPv4 addresses as their clients' target `server_ip`.
-- Both machines should have each other's servers' ports as their clients' target `server_port`.
-- Both machines should share a `chunk_size`, `mystery_number`, and `sample_rate` to avoid glitchiness. **CAUTION**: Better compatibility is likely to change this in the future.
+- Both machines have their server's `server_ip` set to `0.0.0.0`.
+- Both machines have each other's local IPv4 addresses as their clients' target `server_ip`.
+- Both machines have each other's servers' ports as their clients' target `server_port`.
+- It is strongly recommended that both machines have their servers' `relay_audio` to `false`.
+- Both machines share a `chunk_size`, `mystery_number`, and `sample_rate` to avoid glitchiness. **CAUTION**: Better compatibility is likely to change this requirement in the future.
+
+**For a group call**:
+- The server machine must have its `server_ip` set to `0.0.0.0`.
+- The server machine must have its `relay_audio` set to `true`.
+- All client machines must connect their clients' `server_ip` to the server machine's public IPv4 if connection is not local.
+- All machines share `chunk_size`, `mystery_number`, and `sample_rate` to avoid glitchiness. *CAUTION**: Better compatibility is likely to change this requirement in the future.
 
 ## Sending Microphone :studio_microphone: 
 To send your microphone data to a server:
