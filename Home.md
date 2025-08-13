@@ -4,5 +4,7 @@ This is my first wiki. I only wanted an install guide and some quick tips in the
 
 ## Helpful Places
 **[Installation](<>)**
+
 **[Configuration](<>)**
+
 **[FAQ](<>)**
