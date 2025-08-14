@@ -20,9 +20,9 @@
 | | `sample_rate` | 44100 | Integer | The sample rate of the incoming traffic. |
 | | `chunk_size` | 441 | Integer | The chunk size of the incoming traffic. |
 | | `mystery_number` | 1 | Integer | The coefficient of `chunk_size` to get the frames per buffer, should match the total frames per buffer of the client. |
-| | `hear_audio` | true | Boolean | Whether to playback the incoming audio data on the server host's speakers. Conflicts with `relay_audio`. |
+| | `hear_audio` | true | Boolean | Whether to playback the incoming audio data on the server host's speakers. |
 | Networking | | | Section | Configuration options for how the server is networked. |
 | | `server_ip` | 0.0.0.0 | String | The ip to bind the server to. It is recommended to leave as is, since "127.0.0.1" will only listen to incoming traffic from the local PC, and anything else may produce undefined behaviour. |
 | | `server_port` | 20000 | Integer | The port to bind the server to. It is recommended to leave as is for compatibility. |
 | | `enforce_whitelist` | false | Boolean | Whether the server should only accept requests from the IPv4 addresses outlined in `usr/conf/whitelist.json`. |
-| | `relay_audio` | false | Boolean | Whether to broadcast the incoming traffic to all clients sending it, functions as a group call. Conflicts with `hear_audio`. CAUTION: not fully implemented! |
+| | `relay_audio` | false | Boolean | Whether to broadcast the incoming traffic to all clients sending it, functions as a group call. |
