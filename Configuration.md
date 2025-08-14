@@ -24,4 +24,5 @@
 | Networking | | | Section | Configuration options for how the server is networked. |
 | | `server_ip` | 0.0.0.0 | String | The ip to bind the server to. It is recommended to leave as is, since "127.0.0.1" will only listen to incoming traffic from the local PC, and anything else may produce undefined behaviour. |
 | | `server_port` | 20000 | Integer | The port to bind the server to. It is recommended to leave as is for compatibility. |
+| | `enforce_whitelist` | false | Boolean | Whether the server should only accept requests from the IPv4 addresses outlined in `usr/conf/whitelist.json`. |
 | | `relay_audio` | false | Boolean | Whether to broadcast the incoming traffic to all clients sending it, functions as a group call. Conflicts with `hear_audio`. CAUTION: not fully implemented! |
